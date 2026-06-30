@@ -489,10 +489,10 @@ public class VideoDownloader {
         }
     }
 
-    // ══════════════════════════════════════════════════════════════════
     // ══════════════════════════════════════════════════════════════════════
 //  ABOUT US PANEL — REDESIGNED WITH CARD-BASED LAYOUT
 // ══════════════════════════════════════════════════════════════════════
+
     static class AboutUsPanel extends JPanel {
         AboutUsPanel() {
             setLayout(new BorderLayout());
@@ -626,7 +626,7 @@ public class VideoDownloader {
                 featureTitleLabel.setForeground(ACCENT_CYAN);
                 featureTitleLabel.setPreferredSize(new Dimension(180, 20));
 
-                // Feature description
+                // Feature description is given here
                 JLabel featureDescLabel = new JLabel(feat[1]);
                 featureDescLabel.setFont(F_BODY);
                 featureDescLabel.setForeground(TEXT_SEC);
